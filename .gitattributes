@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.gif binary
+*.jpg binary
+notices/*.txt -text -whitespace
+docs/manual.txt -text -whitespace
